@@ -46,7 +46,7 @@ DAndCMatrices DAndCMatrices::StrassenAlgorithm(const DAndCMatrices& matriB) {
         if (matrix.size() <= 64) {
             // std::vector<std::vector<int>> mult = {{matrix[0][0] * matriB.matrix[0][0]}};
             // return DAndCMatrices(mult);
-            return ClassAlgorithm(matriB);
+            return BaseAlgorithm(matriB);
         }
         const int halfSize = matrix.size() / 2;
 
@@ -76,7 +76,7 @@ DAndCMatrices DAndCMatrices::StrassenAlgorithm(const DAndCMatrices& matriB) {
         return zeroes;
     }
 
-DAndCMatrices DAndCMatrices::ClassAlgorithm(const DAndCMatrices& matrixB) {
+DAndCMatrices DAndCMatrices::BaseAlgorithm(const DAndCMatrices& matrixB) {
         std::vector<std::vector<int>> zeroes(matrix.size(), std::vector<int>(matrix.size()));
         const int size = matrix.size();
         for (int i = 0; i < size; ++i) {

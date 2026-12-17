@@ -14,7 +14,7 @@ public:
     DAndCMatrices quarterMatrices(int row, int col, int size) const;
     void placeQuarter(const DAndCMatrices& matrixB, int row, int col, int size);
     DAndCMatrices StrassenAlgorithm(const DAndCMatrices& matrixB);
-    DAndCMatrices ClassAlgorithm(const DAndCMatrices& matrixB);
+    DAndCMatrices BaseAlgorithm(const DAndCMatrices& matrixB);
     void printMatrix();
     DAndCMatrices randomMatrix();
 

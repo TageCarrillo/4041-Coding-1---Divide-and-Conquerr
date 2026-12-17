@@ -14,11 +14,11 @@ int main() {
 
     auto end = std::chrono::high_resolution_clock::now();
 
-    std::cout << std::chrono::duration_cast<std::chrono::microseconds>(end-start).count() << " microseconds" << std::endl << "Class Algorithm Time: ";
+    std::cout << std::chrono::duration_cast<std::chrono::microseconds>(end-start).count() << " microseconds" << std::endl << "Base Algorithm Time: ";
 
     start = std::chrono::high_resolution_clock::now();
 
-    matrixA.ClassAlgorithm(matrixB);
+    matrixA.BaseAlgorithm(matrixB);
 
     end = std::chrono::high_resolution_clock::now();
 
@@ -37,11 +37,11 @@ int main() {
 
     end = std::chrono::high_resolution_clock::now();
 
-    std::cout << std::chrono::duration_cast<std::chrono::microseconds>(end-start).count() << " microseconds" << std::endl << "Class Algorithm Time: ";
+    std::cout << std::chrono::duration_cast<std::chrono::microseconds>(end-start).count() << " microseconds" << std::endl << "Base Algorithm Time: ";
 
     start = std::chrono::high_resolution_clock::now();
 
-    matrixC.ClassAlgorithm(matrixD);
+    matrixC.BaseAlgorithm(matrixD);
 
     end = std::chrono::high_resolution_clock::now();
 
